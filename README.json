@@ -21,7 +21,7 @@
                 "open_issues": 15,
                 "owner": "skills",
                 "repo": "secure-code-game",
-                "stars": 2863,
+                "stars": 2864,
                 "topics": [
                   "ai",
                   "ai-security",
@@ -107,11 +107,11 @@
                 "id": 3623050,
                 "language": "Ruby",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-28T00:45:30Z",
-                "open_issues": 29,
+                "last_commit": "2026-11-28T22:55:30Z",
+                "open_issues": 39,
                 "owner": "Homebrew",
                 "repo": "homebrew-cask",
-                "stars": 22324,
+                "stars": 22326,
                 "topics": [
                   "cask",
                   "hacktoberfest",
@@ -1031,7 +1031,7 @@
                 "language": "CodeQL",
                 "license": "MIT",
                 "last_commit": "2026-11-27T10:07:45Z",
-                "open_issues": 156,
+                "open_issues": 157,
                 "owner": "github",
                 "repo": "codeql-coding-standards",
                 "stars": 235,
@@ -1065,7 +1065,7 @@
                 "open_issues": 24,
                 "owner": "GitHubSecurityLab",
                 "repo": "CodeQL-Community-Packs",
-                "stars": 230,
+                "stars": 231,
                 "topics": [
                   "codeql"
                 ]
@@ -1218,7 +1218,7 @@
                 "open_issues": 24,
                 "owner": "GitHubSecurityLab",
                 "repo": "CodeQL-Community-Packs",
-                "stars": 230,
+                "stars": 231,
                 "topics": [
                   "codeql"
                 ]
@@ -1556,7 +1556,7 @@
             "language": "CodeQL",
             "license": "MIT",
             "last_commit": "2026-11-27T10:07:45Z",
-            "open_issues": 156,
+            "open_issues": 157,
             "owner": "github",
             "repo": "codeql-coding-standards",
             "stars": 235,
@@ -1586,7 +1586,7 @@
             "id": 417247050,
             "language": "Shell",
             "license": null,
-            "last_commit": "2026-11-21T21:42:27Z",
+            "last_commit": "2026-11-28T21:40:43Z",
             "open_issues": 6,
             "owner": "advanced-security",
             "repo": "advanced-security-material",
@@ -1613,7 +1613,7 @@
             "id": 417247050,
             "language": "Shell",
             "license": null,
-            "last_commit": "2026-11-21T21:42:27Z",
+            "last_commit": "2026-11-28T21:40:43Z",
             "open_issues": 6,
             "owner": "advanced-security",
             "repo": "advanced-security-material",
@@ -1633,7 +1633,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:33:37.187Z",
+    "last_updated": "2026-11-28T23:51:40.499Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome CodeQL resources.",
